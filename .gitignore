@@ -9,3 +9,5 @@ target/
 node_modules_broken*/
 package-lock-broken.json
 backend/data/
+*.docx
+~$*.docx
